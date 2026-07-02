@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# local re-judge / candidate-benchmark outputs — never publish these:
+# the folder names (e.g. regenerated/polyglot-i18n/polyglot/) would leak which models you
+# tested, which breaks the repo's model-anonymity principle.
+regenerated/

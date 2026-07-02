@@ -1,0 +1,2254 @@
+{
+  "language": "ta",
+  "engine": "polyglot-engine",
+  "generated_at": "2026-06-28T23:57:16.415053+00:00",
+  "prompt_contract": "production prompt: target by name + system role + JSON schema",
+  "details": [
+    {
+      "id": 1,
+      "candidate": "polyglot-engine",
+      "source": "Save",
+      "translation": "சேமி",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 2,
+      "candidate": "polyglot-engine",
+      "source": "Cancel",
+      "translation": "ரத்து செய்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 3,
+      "candidate": "polyglot-engine",
+      "source": "Delete",
+      "translation": "நீக்கு",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 4,
+      "candidate": "polyglot-engine",
+      "source": "Settings",
+      "translation": "அமைப்புகள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 5,
+      "candidate": "polyglot-engine",
+      "source": "Dashboard",
+      "translation": "டாஷ்போர்ட்",
+      "accuracy": 4,
+      "fluency": 4,
+      "variables": 5,
+      "overall": 4.33
+    },
+    {
+      "id": 6,
+      "candidate": "polyglot-engine",
+      "source": "Search",
+      "translation": "தேடு",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 7,
+      "candidate": "polyglot-engine",
+      "source": "Loading...",
+      "translation": "ஏற்றுகிறது...",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 8,
+      "candidate": "polyglot-engine",
+      "source": "No results found",
+      "translation": "முடிவுகள் எதுவும் கிடைக்கவில்லை",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 9,
+      "candidate": "polyglot-engine",
+      "source": "Back",
+      "translation": "பின்செல்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 10,
+      "candidate": "polyglot-engine",
+      "source": "Next",
+      "translation": "அடுத்து",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 11,
+      "candidate": "polyglot-engine",
+      "source": "Sign up for free",
+      "translation": "இலவசமாக பதிவு செய்யவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 12,
+      "candidate": "polyglot-engine",
+      "source": "Get started",
+      "translation": "தொடங்கவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 13,
+      "candidate": "polyglot-engine",
+      "source": "Add to cart",
+      "translation": "கார்ட்டில் சேர்",
+      "accuracy": 5,
+      "fluency": 4,
+      "variables": 5,
+      "overall": 4.67
+    },
+    {
+      "id": 14,
+      "candidate": "polyglot-engine",
+      "source": "Mark as complete",
+      "translation": "முடிந்ததாகக் குறிக்கவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 15,
+      "candidate": "polyglot-engine",
+      "source": "Download report",
+      "translation": "அறிக்கையைப் பதிவிறக்கவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 16,
+      "candidate": "polyglot-engine",
+      "source": "Invite team member",
+      "translation": "குழு உறுப்பினரை அழைக்கவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 17,
+      "candidate": "polyglot-engine",
+      "source": "Copy to clipboard",
+      "translation": "கிளிப்போர்டுக்கு நகலெடு",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 18,
+      "candidate": "polyglot-engine",
+      "source": "Show more",
+      "translation": "மேலும் காட்டு",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 19,
+      "candidate": "polyglot-engine",
+      "source": "Upgrade plan",
+      "translation": "திட்டத்தை மேம்படுத்து",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 20,
+      "candidate": "polyglot-engine",
+      "source": "Export as CSV",
+      "translation": "CSV ஆக ஏற்றுமதி செய்யவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 21,
+      "candidate": "polyglot-engine",
+      "source": "Home",
+      "translation": "முகப்பு",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 22,
+      "candidate": "polyglot-engine",
+      "source": "Documentation",
+      "translation": "ஆவணமாக்கம்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 23,
+      "candidate": "polyglot-engine",
+      "source": "Pricing",
+      "translation": "விலை நிர்ணயம்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 24,
+      "candidate": "polyglot-engine",
+      "source": "Account settings",
+      "translation": "கணக்கு அமைப்புகள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 25,
+      "candidate": "polyglot-engine",
+      "source": "Billing & plans",
+      "translation": "கட்டணம் மற்றும் திட்டங்கள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 26,
+      "candidate": "polyglot-engine",
+      "source": "Notifications",
+      "translation": "அறிவிப்புகள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 27,
+      "candidate": "polyglot-engine",
+      "source": "Team members",
+      "translation": "குழு உறுப்பினர்கள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 28,
+      "candidate": "polyglot-engine",
+      "source": "API keys",
+      "translation": "API விசைகள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 29,
+      "candidate": "polyglot-engine",
+      "source": "Integrations",
+      "translation": "ஒருங்கிணைப்புகள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 30,
+      "candidate": "polyglot-engine",
+      "source": "Activity log",
+      "translation": "செயல்பாட்டுப் பதிவு",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 31,
+      "candidate": "polyglot-engine",
+      "source": "Enter your email address",
+      "translation": "உங்கள் மின்னஞ்சல் முகவரியை உள்ளிடவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 32,
+      "candidate": "polyglot-engine",
+      "source": "Password must be at least 8 characters",
+      "translation": "கடவுச்சொல் குறைந்தபட்சம் 8 எழுத்துகள் இருக்க வேண்டும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 33,
+      "candidate": "polyglot-engine",
+      "source": "Choose a language",
+      "translation": "ஒரு மொழியைத் தேர்ந்தெடுக்கவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 34,
+      "candidate": "polyglot-engine",
+      "source": "Select your timezone",
+      "translation": "உங்கள் நேர மண்டலத்தைத் தேர்ந்தெடுக்கவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 35,
+      "candidate": "polyglot-engine",
+      "source": "Optional",
+      "translation": "விருப்பத்தேர்வு",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 36,
+      "candidate": "polyglot-engine",
+      "source": "Required field",
+      "translation": "தேவையான புலம்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 37,
+      "candidate": "polyglot-engine",
+      "source": "Upload a file",
+      "translation": "ஒரு கோப்பைப் பதிவேற்றவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 38,
+      "candidate": "polyglot-engine",
+      "source": "Drag and drop files here",
+      "translation": "கோப்புகளை இங்கே இழுத்து விடவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 39,
+      "candidate": "polyglot-engine",
+      "source": "Maximum file size: 10 MB",
+      "translation": "அதிகபட்ச கோப்பு அளவு: 10 MB",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 40,
+      "candidate": "polyglot-engine",
+      "source": "I agree to the Terms of Service and Privacy Policy",
+      "translation": "சேவை விதிமுறைகள் மற்றும் தனியுரிமைக் கொள்கையை நான் ஏற்றுக்கொள்கிறேன்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 41,
+      "candidate": "polyglot-engine",
+      "source": "Something went wrong. Please try again later.",
+      "translation": "ஏதோ தவறு ஏற்பட்டுள்ளது. பிறகு மீண்டும் முயற்சிக்கவும்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 42,
+      "candidate": "polyglot-engine",
+      "source": "Invalid email or password. Please check your credentials and try again.",
+      "translation": "தவறான மின்னஞ்சல் அல்லது கடவுச்சொல். உங்கள் உள்நுழைவு விவரங்களைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 43,
+      "candidate": "polyglot-engine",
+      "source": "You don't have permission to access this resource. Contact your administrator.",
+      "translation": "இந்த வளத்தை அணுக உங்களுக்கு அனுமதி இல்லை. உங்கள் நிர்வாகியைத் தொடர்பு கொள்ளவும்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 44,
+      "candidate": "polyglot-engine",
+      "source": "Your session has expired. Please sign in again to continue.",
+      "translation": "உங்கள் அமர்வு காலாவதியாகிவிட்டது. தொடர மீண்டும் உள்நுழையவும்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 45,
+      "candidate": "polyglot-engine",
+      "source": "Failed to save changes. Check your connection and try again.",
+      "translation": "மாற்றங்களைச் சேமிக்க முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 46,
+      "candidate": "polyglot-engine",
+      "source": "This action cannot be undone. Are you sure you want to proceed?",
+      "translation": "இந்தச் செயலைத் திரும்பப் பெற முடியாது. நீங்கள் தொடர விரும்புகிறீர்களா?",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 47,
+      "candidate": "polyglot-engine",
+      "source": "The file you uploaded exceeds the maximum size limit.",
+      "translation": "நீங்கள் பதிவேற்றிய கோப்பு அதிகபட்ச அளவு வரம்பை மீறுகிறது.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 48,
+      "candidate": "polyglot-engine",
+      "source": "Network error. Please check your internet connection.",
+      "translation": "நெட்வொர்க் பிழை. உங்கள் இணைய இணைப்பைச் சரிபார்க்கவும்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 49,
+      "candidate": "polyglot-engine",
+      "source": "This email address is already associated with an existing account.",
+      "translation": "இந்த மின்னஞ்சல் முகவரி ஏற்கனவே ஒரு கணக்குடன் இணைக்கப்பட்டுள்ளது.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 50,
+      "candidate": "polyglot-engine",
+      "source": "Rate limit exceeded. Please wait a moment before trying again.",
+      "translation": "விகித வரம்பு மீறப்பட்டது. மீண்டும் முயற்சிக்கும் முன் சிறிது நேரம் காத்திருக்கவும்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 51,
+      "candidate": "polyglot-engine",
+      "source": "Changes saved successfully!",
+      "translation": "மாற்றங்கள் வெற்றிகரமாகச் சேமிக்கப்பட்டன!",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 52,
+      "candidate": "polyglot-engine",
+      "source": "Your account has been created. Check your email to verify.",
+      "translation": "உங்கள் கணக்கு உருவாக்கப்பட்டது. சரிபார்க்க உங்கள் மின்னஞ்சலைப் பார்க்கவும்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 53,
+      "candidate": "polyglot-engine",
+      "source": "Team member invited. They will receive an email shortly.",
+      "translation": "குழு உறுப்பினர் அழைக்கப்பட்டார். அவர்கள் விரைவில் மின்னஞ்சலைப் பெறுவார்கள்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 54,
+      "candidate": "polyglot-engine",
+      "source": "Payment processed. Your plan has been upgraded.",
+      "translation": "பணம் செலுத்தப்பட்டது. உங்கள் திட்டம் மேம்படுத்தப்பட்டுள்ளது.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 55,
+      "candidate": "polyglot-engine",
+      "source": "File uploaded successfully.",
+      "translation": "கோப்பு வெற்றிகரமாகப் பதிவேற்றப்பட்டது.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 56,
+      "candidate": "polyglot-engine",
+      "source": "Welcome back, {name}!",
+      "translation": "மீண்டும் வருக, {name}!",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 57,
+      "candidate": "polyglot-engine",
+      "source": "You have {count} unread notifications",
+      "translation": "உங்களிடம் {count} படிக்காத அறிவிப்புகள் உள்ளன",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 58,
+      "candidate": "polyglot-engine",
+      "source": "{name} invited you to join {team}",
+      "translation": "{name} உங்களை {team} அணியில் சேர அழைத்துள்ளார்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 59,
+      "candidate": "polyglot-engine",
+      "source": "Last updated {timeAgo}",
+      "translation": "கடைசியாக புதுப்பிக்கப்பட்டது {timeAgo}",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 60,
+      "candidate": "polyglot-engine",
+      "source": "Showing {start} to {end} of {total} results",
+      "translation": "{total} முடிவுகளில் {start} முதல் {end} வரை காட்டுகிறது",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 61,
+      "candidate": "polyglot-engine",
+      "source": "{percentage}% complete",
+      "translation": "{percentage}% முடிந்தது",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 62,
+      "candidate": "polyglot-engine",
+      "source": "Are you sure you want to delete {itemName}?",
+      "translation": "{itemName} ஐ நிச்சயமாக நீக்க விரும்புகிறீர்களா?",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 63,
+      "candidate": "polyglot-engine",
+      "source": "Logged in as {email}",
+      "translation": "{email} என உள்நுழைந்துள்ளீர்கள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 64,
+      "candidate": "polyglot-engine",
+      "source": "{count} items selected",
+      "translation": "{count} உருப்படிகள் தேர்ந்தெடுக்கப்பட்டுள்ளன",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 65,
+      "candidate": "polyglot-engine",
+      "source": "Your trial expires in {days} days",
+      "translation": "உங்கள் சோதனைக் காலம் {days} நாட்களில் முடிவடையும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 66,
+      "candidate": "polyglot-engine",
+      "source": "1 file | {count} files",
+      "translation": "1 கோப்பு | {count} கோப்புகள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 67,
+      "candidate": "polyglot-engine",
+      "source": "1 member | {count} members",
+      "translation": "1 உறுப்பினர் | {count} உறுப்பினர்கள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 68,
+      "candidate": "polyglot-engine",
+      "source": "1 day ago | {count} days ago",
+      "translation": "1 நாள் முன் | {count} நாட்களுக்கு முன்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 69,
+      "candidate": "polyglot-engine",
+      "source": "1 result | {count} results",
+      "translation": "1 முடிவு | {count} முடிவுகள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 70,
+      "candidate": "polyglot-engine",
+      "source": "1 comment | {count} comments",
+      "translation": "1 கருத்து | {count} கருத்துகள்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 71,
+      "candidate": "polyglot-engine",
+      "source": "Polyglot detects every untranslated string in your codebase using AST-level parsing. No more regex scripts, no more missed strings, no more broken UIs in production.",
+      "translation": "Polyglot AST-நிலை பாகுபடுத்தலைப் பயன்படுத்தி உங்கள் கோட்பேஸில் மொழிபெயர்க்கப்படாத ஒவ்வொரு சரத்தையும் கண்டறிகிறது. இனி ரெஜெக்ஸ் ஸ்கிரிப்ட்கள் இல்லை, விடுபட்ட சரங்கள் இல்லை, தயாரிப்பில் உடைந்த UI கள் இல்லை.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 72,
+      "candidate": "polyglot-engine",
+      "source": "Start with our free tier and upgrade as your team grows. Polyglot scales from solo developers to enterprise teams without changing your workflow.",
+      "translation": "எங்கள் இலவசத் திட்டத்துடன் தொடங்கி, உங்கள் குழு வளரும்போது மேம்படுத்தவும். உங்கள் பணிப்பாய்வை மாற்றாமல், தனிப்பட்ட டெவலப்பர்கள் முதல் நிறுவனக் குழுக்கள் வரை Polyglot அளவிடப்படுகிறது.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 73,
+      "candidate": "polyglot-engine",
+      "source": "Our AI-powered translations understand context, preserve interpolation variables, and respect your glossary — so your German users never see truncated buttons.",
+      "translation": "எங்கள் AI-இயக்கப்படும் மொழிபெயர்ப்புகள் சூழலைப் புரிந்துகொள்கின்றன, இன்டர்போலேஷன் மாறிகளைப் பாதுகாக்கின்றன மற்றும் உங்கள் அகராதியை மதிக்கின்றன — எனவே உங்கள் ஜெர்மன் பயனர்கள் ஒருபோதும் வெட்டப்பட்ட பட்டன்களைப் பார்க்க மாட்டார்கள்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 74,
+      "candidate": "polyglot-engine",
+      "source": "We take the security of your code seriously. Source code is never stored on our servers — only the extracted strings are transmitted for translation.",
+      "translation": "உங்கள் குறியீட்டின் பாதுகாப்பை நாங்கள் தீவிரமாக எடுத்துக்கொள்கிறோம். மூலக் குறியீடு எங்கள் சர்வர்களில் ஒருபோதும் சேமிக்கப்படாது — பிரித்தெடுக்கப்பட்ட சரங்கள் மட்டுமே மொழிபெயர்ப்பிற்கு அனுப்பப்படும்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 75,
+      "candidate": "polyglot-engine",
+      "source": "Join thousands of developers who ship multilingual apps with confidence. Polyglot integrates with your CI/CD pipeline, catches missing translations before they reach production, and keeps your translation files in sync.",
+      "translation": "பலமொழி பயன்பாடுகளை நம்பிக்கையுடன் வெளியிடும் ஆயிரக்கணக்கான டெவலப்பர்களுடன் இணையுங்கள். Polyglot உங்கள் CI/CD பைப்லைனுடன் ஒருங்கிணைகிறது, தயாரிப்பை அடைவதற்கு முன்பே விடுபட்ட மொழிபெயர்ப்புகளைக் கண்டறிகிறது மற்றும் உங்கள் மொழிபெயர்ப்பு கோப்புகளை ஒத்திசைவாக வைத்திருக்கிறது.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 76,
+      "candidate": "polyglot-engine",
+      "source": "By continuing, you agree to our Terms of Service and acknowledge that you have read our Privacy Policy. We use cookies to improve your experience.",
+      "translation": "தொடர்வதன் மூலம், நீங்கள் எங்கள் சேவை விதிமுறைகளை ஒப்புக்கொள்கிறீர்கள் மற்றும் எங்கள் தனியுரிமைக் கொள்கையைப் படித்ததை ஒப்புக்கொள்கிறீர்கள். உங்கள் அனுபவத்தை மேம்படுத்த நாங்கள் குக்கீகளைப் பயன்படுத்துகிறோம்.",
+      "accuracy": 4,
+      "fluency": 4,
+      "variables": 5,
+      "overall": 4.33
+    },
+    {
+      "id": 77,
+      "candidate": "polyglot-engine",
+      "source": "This project has no untranslated strings. All detected content has been translated and validated across your target languages.",
+      "translation": "இந்தத் திட்டத்தில் மொழிபெயர்க்கப்படாத சரங்கள் இல்லை. கண்டறியப்பட்ட அனைத்து உள்ளடக்கமும் உங்கள் இலக்கு மொழிகளில் மொழிபெயர்க்கப்பட்டு சரிபார்க்கப்பட்டுள்ளது.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 78,
+      "candidate": "polyglot-engine",
+      "source": "Configure your translation pipeline in under 5 minutes. Run polyglot init, set your target languages, and start scanning. No account required for detection.",
+      "translation": "5 நிமிடங்களுக்குள் உங்கள் மொழிபெயர்ப்பு பைப்லைனை உள்ளமைக்கவும். polyglot init ஐ இயக்கி, உங்கள் இலக்கு மொழிகளை அமைத்து, ஸ்கேன் செய்யத் தொடங்கவும். கண்டறிதலுக்கு கணக்கு தேவையில்லை.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 79,
+      "candidate": "polyglot-engine",
+      "source": "Your subscription will renew automatically on {date}. You can cancel anytime from your billing settings without losing access until the end of your current period.",
+      "translation": "உங்கள் சந்தா {date} அன்று தானாகவே புதுப்பிக்கப்படும். உங்கள் தற்போதைய காலத்தின் முடிவு வரை அணுகலை இழக்காமல், உங்கள் பில்லிங் அமைப்புகளிலிருந்து எந்த நேரத்திலும் இதை ரத்துசெய்யலாம்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 80,
+      "candidate": "polyglot-engine",
+      "source": "We couldn't process your request because the server is temporarily unavailable. This usually resolves within a few minutes. If the problem persists, please contact support.",
+      "translation": "சேவையகம் தற்காலிகமாகக் கிடைக்காததால் உங்கள் கோரிக்கையை எங்களால் செயல்படுத்த முடியவில்லை. இது பொதுவாக சில நிமிடங்களில் தீர்க்கப்படும். சிக்கல் தொடர்ந்தால், ஆதரவைத் தொடர்பு கொள்ளவும்.",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 81,
+      "candidate": "polyglot-engine",
+      "source": "Powered by Polyglot",
+      "translation": "Polyglot மூலம் இயக்கப்படுகிறது",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 82,
+      "candidate": "polyglot-engine",
+      "source": "Sign in with GitHub",
+      "translation": "GitHub மூலம் உள்நுழை",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 83,
+      "candidate": "polyglot-engine",
+      "source": "Deploy to Vercel",
+      "translation": "Vercel-இல் வெளியிடு",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 84,
+      "candidate": "polyglot-engine",
+      "source": "Connect your Slack workspace",
+      "translation": "உங்கள் Slack பணியிடத்தை இணைக்கவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 85,
+      "candidate": "polyglot-engine",
+      "source": "View on GitHub",
+      "translation": "GitHub இல் காண்க",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 86,
+      "candidate": "polyglot-engine",
+      "source": "Close dialog",
+      "translation": "உரையாடலை மூடு",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 87,
+      "candidate": "polyglot-engine",
+      "source": "Open navigation menu",
+      "translation": "வழிசெலுத்தல் மெனுவைத் திற",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 88,
+      "candidate": "polyglot-engine",
+      "source": "Toggle dark mode",
+      "translation": "இருண்ட பயன்முறையை மாற்று",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 89,
+      "candidate": "polyglot-engine",
+      "source": "Expand sidebar",
+      "translation": "பக்கப்பட்டியை விரிவாக்கு",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 90,
+      "candidate": "polyglot-engine",
+      "source": "Sort by date",
+      "translation": "தேதி வாரியாக வரிசைப்படுத்து",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 91,
+      "candidate": "polyglot-engine",
+      "source": "N/A",
+      "translation": "பொருந்தாது",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 92,
+      "candidate": "polyglot-engine",
+      "source": "OK",
+      "translation": "சரி",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 93,
+      "candidate": "polyglot-engine",
+      "source": "e.g., john@example.com",
+      "translation": "எ.கா., john@example.com",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 94,
+      "candidate": "polyglot-engine",
+      "source": "Step 1 of 3",
+      "translation": "படி 1/3",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 95,
+      "candidate": "polyglot-engine",
+      "source": "$9.99/month",
+      "translation": "$9.99/மாதம்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 96,
+      "candidate": "polyglot-engine",
+      "source": "Don't have an account? Sign up",
+      "translation": "கணக்கு இல்லையா? பதிவு செய்யவும்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 97,
+      "candidate": "polyglot-engine",
+      "source": "What's new",
+      "translation": "புதியவை என்ன",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 98,
+      "candidate": "polyglot-engine",
+      "source": "Last synced: 2 min ago",
+      "translation": "கடைசியாக ஒத்திசைக்கப்பட்டது: 2 நிமிடங்களுக்கு முன்",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 99,
+      "candidate": "polyglot-engine",
+      "source": "Pro",
+      "translation": "ப்ரோ",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    },
+    {
+      "id": 100,
+      "candidate": "polyglot-engine",
+      "source": "🎉 You're all set!",
+      "translation": "🎉 நீங்கள் தயாராகிவிட்டீர்கள்!",
+      "accuracy": 5,
+      "fluency": 5,
+      "variables": 5,
+      "overall": 5.0
+    }
+  ],
+  "judged_by": "deepseek-ai/DeepSeek-V4-Pro",
+  "aggregate": {
+    "accuracy": 4.98,
+    "fluency": 4.97,
+    "variables": 5.0,
+    "overall": 4.98,
+    "distribution": {
+      "pct_flawless": 97,
+      "pct_minor_or_better": 100,
+      "pct_variables_perfect": 100
+    }
+  },
+  "judges": {
+    "moonshotai/Kimi-K2.6": {
+      "judged_at": "2026-07-02T23:10:36.869785+00:00",
+      "aggregate": {
+        "accuracy": 4.97,
+        "fluency": 4.89,
+        "variables": 5.0,
+        "overall": 4.95,
+        "distribution": {
+          "pct_flawless": 88,
+          "pct_minor_or_better": 100,
+          "pct_variables_perfect": 100
+        }
+      },
+      "scores": {
+        "1": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "2": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "3": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "4": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "5": {
+          "accuracy": 4,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.33
+        },
+        "6": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "7": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "8": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "9": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "10": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "11": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "12": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "13": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "14": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "15": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "16": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "17": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "18": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "19": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "20": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "21": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "22": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "23": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "24": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "25": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "26": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "27": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "28": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "29": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "30": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "31": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "32": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "33": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "34": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "35": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "36": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "37": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "38": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "39": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "40": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "41": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "42": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "43": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "44": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "45": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "46": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "47": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "48": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "49": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "50": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "51": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "52": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "53": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "54": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "55": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "56": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "57": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "58": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "59": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "60": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "61": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "62": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "63": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "64": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "65": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "66": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "67": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "68": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "69": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "70": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "71": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "72": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "73": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "74": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "75": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "76": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "77": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "78": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "79": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "80": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "81": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "82": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "83": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "84": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "85": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "86": {
+          "accuracy": 4,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "87": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "88": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "89": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "90": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "91": {
+          "accuracy": 4,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.33
+        },
+        "92": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "93": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "94": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "95": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "96": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "97": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "98": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "99": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "100": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        }
+      }
+    },
+    "zai-org/GLM-5.2": {
+      "judged_at": "2026-07-02T23:15:36.318887+00:00",
+      "aggregate": {
+        "accuracy": 4.97,
+        "fluency": 4.91,
+        "variables": 5.0,
+        "overall": 4.96,
+        "distribution": {
+          "pct_flawless": 91,
+          "pct_minor_or_better": 100,
+          "pct_variables_perfect": 100
+        }
+      },
+      "scores": {
+        "1": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "2": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "3": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "4": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "5": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "6": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "7": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "8": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "9": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "10": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "11": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "12": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "13": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "14": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "15": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "16": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "17": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "18": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "19": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "20": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "21": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "22": {
+          "accuracy": 4,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.33
+        },
+        "23": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "24": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "25": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "26": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "27": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "28": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "29": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "30": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "31": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "32": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "33": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "34": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "35": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "36": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "37": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "38": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "39": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "40": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "41": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "42": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "43": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "44": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "45": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "46": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "47": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "48": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "49": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "50": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "51": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "52": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "53": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "54": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "55": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "56": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "57": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "58": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "59": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "60": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "61": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "62": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "63": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "64": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "65": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "66": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "67": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "68": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "69": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "70": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "71": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "72": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "73": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "74": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "75": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "76": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "77": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "78": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "79": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "80": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "81": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "82": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "83": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "84": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "85": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "86": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "87": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "88": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "89": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "90": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "91": {
+          "accuracy": 4,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "92": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "93": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "94": {
+          "accuracy": 4,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.33
+        },
+        "95": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "96": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "97": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "98": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        },
+        "99": {
+          "accuracy": 5,
+          "fluency": 4,
+          "variables": 5,
+          "overall": 4.67
+        },
+        "100": {
+          "accuracy": 5,
+          "fluency": 5,
+          "variables": 5,
+          "overall": 5.0
+        }
+      }
+    }
+  }
+}

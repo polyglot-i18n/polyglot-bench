@@ -1,0 +1,250 @@
+{
+  "note": "The 49 translation targets Polyglot supports — the 50-language catalog minus English (the source). Mirrors backend Polyglot.Languages and the CLI catalog (polyglot languages --format json); the same code resolves to the same name everywhere the model sees a language. Codes are lowercased for filesystem-safe result filenames; the backend resolves them case-insensitively. The `published` flag marks languages scored in results/; all 49 are now published (49 result files exist), so `run.py --new-only` — which selects unpublished languages — is a no-op until a new language is added with published:false.",
+  "languages": [
+    {
+      "code": "af",
+      "name": "Afrikaans",
+      "published": true
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "published": true
+    },
+    {
+      "code": "bg",
+      "name": "Bulgarian",
+      "published": true
+    },
+    {
+      "code": "bn",
+      "name": "Bengali",
+      "published": true
+    },
+    {
+      "code": "ca",
+      "name": "Catalan",
+      "published": true
+    },
+    {
+      "code": "cs",
+      "name": "Czech",
+      "published": true
+    },
+    {
+      "code": "da",
+      "name": "Danish",
+      "published": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "published": true
+    },
+    {
+      "code": "el",
+      "name": "Greek",
+      "published": true
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "published": true
+    },
+    {
+      "code": "et",
+      "name": "Estonian",
+      "published": true
+    },
+    {
+      "code": "fa",
+      "name": "Persian",
+      "published": true
+    },
+    {
+      "code": "fi",
+      "name": "Finnish",
+      "published": true
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "published": true
+    },
+    {
+      "code": "he",
+      "name": "Hebrew",
+      "published": true
+    },
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "published": true
+    },
+    {
+      "code": "hr",
+      "name": "Croatian",
+      "published": true
+    },
+    {
+      "code": "hu",
+      "name": "Hungarian",
+      "published": true
+    },
+    {
+      "code": "id",
+      "name": "Indonesian",
+      "published": true
+    },
+    {
+      "code": "is",
+      "name": "Icelandic",
+      "published": true
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "published": true
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "published": true
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "published": true
+    },
+    {
+      "code": "lt",
+      "name": "Lithuanian",
+      "published": true
+    },
+    {
+      "code": "lv",
+      "name": "Latvian",
+      "published": true
+    },
+    {
+      "code": "mr",
+      "name": "Marathi",
+      "published": true
+    },
+    {
+      "code": "ms",
+      "name": "Malay",
+      "published": true
+    },
+    {
+      "code": "nb",
+      "name": "Norwegian Bokmål",
+      "published": true
+    },
+    {
+      "code": "nl",
+      "name": "Dutch",
+      "published": true
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "published": true
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "published": true
+    },
+    {
+      "code": "pt-br",
+      "name": "Portuguese (Brazil)",
+      "published": true
+    },
+    {
+      "code": "ro",
+      "name": "Romanian",
+      "published": true
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "published": true
+    },
+    {
+      "code": "sk",
+      "name": "Slovak",
+      "published": true
+    },
+    {
+      "code": "sl",
+      "name": "Slovenian",
+      "published": true
+    },
+    {
+      "code": "sr",
+      "name": "Serbian",
+      "published": true
+    },
+    {
+      "code": "sv",
+      "name": "Swedish",
+      "published": true
+    },
+    {
+      "code": "sw",
+      "name": "Swahili",
+      "published": true
+    },
+    {
+      "code": "ta",
+      "name": "Tamil",
+      "published": true
+    },
+    {
+      "code": "te",
+      "name": "Telugu",
+      "published": true
+    },
+    {
+      "code": "th",
+      "name": "Thai",
+      "published": true
+    },
+    {
+      "code": "tl",
+      "name": "Tagalog",
+      "published": true
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "published": true
+    },
+    {
+      "code": "uk",
+      "name": "Ukrainian",
+      "published": true
+    },
+    {
+      "code": "ur",
+      "name": "Urdu",
+      "published": true
+    },
+    {
+      "code": "vi",
+      "name": "Vietnamese",
+      "published": true
+    },
+    {
+      "code": "zh",
+      "name": "Chinese (Simplified)",
+      "published": true
+    },
+    {
+      "code": "zh-tw",
+      "name": "Chinese (Traditional)",
+      "published": true
+    }
+  ]
+}
